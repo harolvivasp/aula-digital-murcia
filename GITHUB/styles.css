@@ -1,0 +1,49 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #0056b3;
+    color: white;
+    padding: 2rem 0;
+}
+
+.contenedor-cursos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.curso-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+}
+
+.precio {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0056b3;
+    font-size: 1.2rem;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background: #333;
+    color: white;
+}
